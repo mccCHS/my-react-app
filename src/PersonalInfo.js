@@ -2,7 +2,7 @@ import genericPhoto from './genericPhoto.png';
 
 export function PersonalInfo() {
   return (
-    <div>
+    <div className="section-text">
       <h2>Personal Information</h2>
       <h3>Caden Sedlacek</h3>
       <p>
