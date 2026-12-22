@@ -70,6 +70,10 @@ body {
   padding: 2em;
 }
 
+.section-text {
+  color: #ffffff;
+}
+
 .read-the-docs {
-  color: #888;
+  color: #ebebeb;
 }
